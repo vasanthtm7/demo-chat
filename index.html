@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Knowledge Assistant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT PANEL (AI MODES) -->
+  <aside class="sidebar">
+    <h2>AI Modules</h2>
+
+    <div class="module active">📘 AI Tutor</div>
+    <div class="module">💻 Code Assistant</div>
+    <div class="module">🧪 Project Helper</div>
+    <div class="module">🎯 Interview Bot</div>
+  </aside>
+
+  <!-- RIGHT PANEL -->
+  <main class="main">
+
+    <header class="top-bar">
+      🧠 AI Tutor <span class="status">Online</span>
+    </header>
+
+    <section class="conversation" id="chat"></section>
+
+    <section class="input-box">
+      <input id="input" placeholder="Ask the AI..." />
+      <button id="send">Ask</button>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
